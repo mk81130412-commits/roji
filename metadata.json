@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Zoya - AI Voice Assistant",
+  "description": "A customizable, sassy, and intelligent AI voice assistant with personal profiles and contact integrations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
